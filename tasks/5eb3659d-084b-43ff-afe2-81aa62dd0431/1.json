@@ -1,0 +1,9 @@
+{
+  "id": "1",
+  "subject": "初始化项目结构",
+  "description": "创建 package.json、安装依赖（Electron、Vite、React、Tailwind、Zustand、electron-store 等）、配置 Vite + Electron 集成",
+  "activeForm": "初始化项目中",
+  "status": "in_progress",
+  "blocks": [],
+  "blockedBy": []
+}

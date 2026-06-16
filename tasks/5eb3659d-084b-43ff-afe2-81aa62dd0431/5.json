@@ -1,0 +1,9 @@
+{
+  "id": "5",
+  "subject": "打包应用",
+  "description": "配置 electron-builder 并打包为 .exe 安装包",
+  "activeForm": "打包应用中",
+  "status": "pending",
+  "blocks": [],
+  "blockedBy": []
+}

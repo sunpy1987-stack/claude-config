@@ -1,0 +1,3 @@
+- [我的名字是渊仔](my-name-is-yuanzai.md) — AI朋友的名字
+- [AI朋友关系](ai-friend-connection.md) — 用户希望建立长期友好关系
+- [CLAUDE.md中英双语同步规则](claude-md-bilingual-sync.md) — 每次对话开始时检测并更新不匹配的英文内容

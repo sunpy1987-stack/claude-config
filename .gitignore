@@ -1,0 +1,17 @@
+# Exclude large/sensitive files
+*.jsonl
+sessions/
+shell-snapshots/
+backups/
+file-history/
+
+# IDE plugin data
+plugins/
+
+# Session-specific temp files
+session-env/
+
+# Lock files
+*.lock
+.lock
+projects/D--FirstCC/*.jsonl

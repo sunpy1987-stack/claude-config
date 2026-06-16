@@ -1,0 +1,9 @@
+{
+  "id": "2",
+  "subject": "实现计时器模块",
+  "description": "番茄钟计时逻辑、状态切换（focus/break/longBreak）、ProgressRing 圆形进度条、TimerControls 控制按钮",
+  "activeForm": "实现计时器模块中",
+  "status": "pending",
+  "blocks": [],
+  "blockedBy": []
+}

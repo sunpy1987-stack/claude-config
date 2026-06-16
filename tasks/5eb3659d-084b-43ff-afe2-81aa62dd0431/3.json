@@ -1,0 +1,9 @@
+{
+  "id": "3",
+  "subject": "实现任务管理模块",
+  "description": "任务 CRUD、任务与番茄钟关联、TaskList 列表展示、TaskInput 输入组件",
+  "activeForm": "实现任务管理模块中",
+  "status": "pending",
+  "blocks": [],
+  "blockedBy": []
+}

@@ -1,0 +1,9 @@
+{
+  "id": "4",
+  "subject": "实现设置和系统集成",
+  "description": "设置面板、系统托盘、通知、提示音",
+  "activeForm": "实现设置和系统集成中",
+  "status": "pending",
+  "blocks": [],
+  "blockedBy": []
+}
